@@ -13,6 +13,7 @@ submitted the moment each one lands.
 ## Posts
 
 - https://x.com/leo_thoomaz/status/2134833159527424302
+- https://x.com/leo_thoomaz/status/2134848318840955107
 
 ## Run
 
